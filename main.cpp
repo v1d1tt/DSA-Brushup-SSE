@@ -39,7 +39,7 @@ vector<int> generateRandomArray(int n) {
 int main() {
     // Seed the random number generator for unique results every run
     srand((unsigned int)time(0));
-    cout << "DSA-Brushup-MACS: Performance Profiler \n";
+    cout << "DSA-Brushup-SSE: Performance Profiler \n";
 
     // DATA STRUCTURE Operations
     cout << "Abstract Data Structures (Operations) \n";

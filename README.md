@@ -1,4 +1,4 @@
-**DSA-Brushup-MACS**
+**DSA-Brushup-SSE**
 
 A comprehensive C++ repository designed for brushing up on Abstract Data Structures and profiling core Algorithms. Built as a hands-on refresher for midterms and algorithmic problem-solving. 
 
@@ -8,7 +8,7 @@ To implement, test, and benchmark standard Data Structures (via C++ STL) alongsi
 **Repository Structure:**
 
 ```
-DSA-Brushup-MACS/
+DSA-Brushup-SSE/
 ├── main.cpp                  # The main runner, profiler, & tester
 ├── data_structures/          # STL & Custom CRUD operations
 │   ├── LinearStructures.hpp  # Arrays, Vectors, Strings, Singly/Doubly Lists
@@ -33,6 +33,13 @@ DSA-Brushup-MACS/
         └── Kadane.hpp        # Maximum subarray sum in O(N)
 ```
      
+**Run it:**
+
+```
+g++ -std=c++17 main.cpp -o main
+./main
+```
+
 **Performance Analysis:**
 
 To empirically verify our theoretical time complexities, we benchmarked our algorithms by scaling the input array from N = 1,000 to N = 10,000 (a 10x increase). 
@@ -50,20 +57,20 @@ perfectly demonstrating the fatal scaling of O(N²) compared to O(N log N).
 
 **Explained in words:**
 
-The Divide & Conquer ALgos: O(N log N)
+The Divide & Conquer Algos: O(N log N)
 Verified via the Master's Theorem
 Merge Sort: Iterations grew from ~10k to ~133k (a 13.4x increase).
 Quick Sort: Iterations grew from ~11k to ~164k (a 14.1x increase).
 The Takeaway: Instead of a massive 100x penalty, the `log N` factor kept the scaling highly efficient. This perfectly aligns with the Master's Theorem (Case 2) predictions for divide-and-conquer recurrences.
 
-The Quadratic Heavyweight ALgos: O(N²)
+The Quadratic Heavyweight Algos: O(N²)
 Verified via Polynomial Growth
 Bubble & Selection Sort: Iterations skyrocketed from ~500,000 to nearly 50,000,000.
 The Takeaway: A 10x increase in input size resulted in a massive 100x increase in actual work, proving the harsh reality of the N² theoretical bound.
 
 The Linear & Logarithmic Algos: O(N) & O(log N)
-Kadane's & Linear Search:** Iterations scaled perfectly by 10x, representing a direct 1:1 linear relationship with the data size.
-Binary Search:** It took only 3 extra steps to search a dataset 10 times larger, showcasing the extreme efficiency of halving the search space.
+Kadane's & Linear Search: Iterations scaled perfectly by 10x, representing a direct 1:1 linear relationship with the data size.
+Binary Search: It took only 3 extra steps to search a dataset 10 times larger, showcasing the extreme efficiency of halving the search space.
 
 Graph Traversals: O(V + E)
 BFS & DFS: Traversed our 6-node, 7-edge network in exactly 6 steps.
@@ -76,4 +83,4 @@ Dijkstra's: Found the shortest path in 7 steps, verifying the efficiency of usin
 
 **AUTHOR: Vidit Arora**
 
-Done as an Assignment in the DSA group of MACS.
+Done as an Assignment in the DSA group of SSE (Society of Software Engineers, DTU).
